@@ -1,0 +1,62 @@
+/* Responsive Styles */
+
+@media (max-width: 991.98px) {
+    .navbar {
+        background: var(--white-color);
+        padding: 0.5rem 0;
+    }
+
+    .navbar-collapse {
+        margin-top: 1rem;
+        background: var(--white-color);
+        padding: 1rem;
+        border-radius: 5px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .nav-item {
+        padding: 0.5rem 0;
+    }
+
+    .hero-section {
+        text-align: center;
+        padding-top: 150px;
+    }
+
+    .hero-section .d-flex {
+        justify-content: center;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+
+    .section-title h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .display-3 {
+        font-size: 2.5rem;
+    }
+
+    .display-4 {
+        font-size: 2rem;
+    }
+
+    .btn-lg {
+        padding: 0.6rem 1.5rem;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+
+    .portfolio-item {
+        height: 250px;
+    }
+}

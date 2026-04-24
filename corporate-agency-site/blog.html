@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Bexon</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header></header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="bg-light pt-5 mt-5">
+            <div class="container py-5 text-center">
+                <h1 class="display-4">Read Our Blog</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb justify-content-center">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Blog</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="row">
+                    <!-- Blog List -->
+                    <div class="col-lg-8">
+                        <div class="row g-4">
+                            <!-- Post 1 -->
+                            <div class="col-12" data-aos="fade-up">
+                                <div class="card border-0 shadow-sm overflow-hidden">
+                                    <img src="images/blog-1.svg" class="card-img-top" alt="Blog">
+                                    <div class="card-body p-4">
+                                        <div class="d-flex mb-3 text-muted small">
+                                            <span class="me-3"><i class="far fa-calendar-alt me-1"></i> 28 Feb, 2025</span>
+                                            <span><i class="far fa-user me-1"></i> By Ellinien Loma</span>
+                                        </div>
+                                        <h2 class="card-title h3"><a href="blog-details.html">Harnessing Digital Transformation: A Roadmap Businesses.</a></h2>
+                                        <p class="card-text">In today's fast-paced business environment, the key to staying ahead of the competition lies in embracing innovation and digital transformation...</p>
+                                        <a href="blog-details.html" class="btn btn-link text-primary p-0 fw-bold">Read More <i class="fas fa-arrow-right ms-1"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Post 2 -->
+                            <div class="col-12" data-aos="fade-up">
+                                <div class="card border-0 shadow-sm overflow-hidden">
+                                    <img src="images/blog-2.svg" class="card-img-top" alt="Blog">
+                                    <div class="card-body p-4">
+                                        <div class="d-flex mb-3 text-muted small">
+                                            <span class="me-3"><i class="far fa-calendar-alt me-1"></i> 25 Feb, 2025</span>
+                                            <span><i class="far fa-user me-1"></i> By Admin</span>
+                                        </div>
+                                        <h2 class="card-title h3"><a href="blog-details.html">Mastering Change Management: Lessons for Businesses.</a></h2>
+                                        <p class="card-text">Change is inevitable, and in today's fast-paced business landscape, the ability to manage and lead through change is crucial to long-term success...</p>
+                                        <a href="blog-details.html" class="btn btn-link text-primary p-0 fw-bold">Read More <i class="fas fa-arrow-right ms-1"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pagination -->
+                        <nav class="mt-5">
+                            <ul class="pagination">
+                                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                <li class="page-item"><a class="page-link" href="#"><i class="fas fa-chevron-right"></i></a></li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <div class="col-lg-4 mt-5 mt-lg-0">
+                        <div class="p-4 bg-light rounded mb-4">
+                            <h4>Search here</h4>
+                            <div class="input-group">
+                                <input type="text" class="form-control" placeholder="Search...">
+                                <button class="btn btn-primary" type="button"><i class="fas fa-search"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="p-4 bg-light rounded mb-4">
+                            <h4>Categories</h4>
+                            <ul class="list-group list-group-flush bg-transparent">
+                                <li class="list-group-item bg-transparent d-flex justify-content-between align-items-center">
+                                    <a href="#">Innovation</a>
+                                    <span class="badge bg-primary rounded-pill">03</span>
+                                </li>
+                                <li class="list-group-item bg-transparent d-flex justify-content-between align-items-center">
+                                    <a href="#">Leadership</a>
+                                    <span class="badge bg-primary rounded-pill">02</span>
+                                </li>
+                                <li class="list-group-item bg-transparent d-flex justify-content-between align-items-center">
+                                    <a href="#">Technology</a>
+                                    <span class="badge bg-primary rounded-pill">03</span>
+                                </li>
+                                <li class="list-group-item bg-transparent d-flex justify-content-between align-items-center">
+                                    <a href="#">Marketing</a>
+                                    <span class="badge bg-primary rounded-pill">06</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="p-4 bg-light rounded">
+                            <h4>Tags</h4>
+                            <div class="d-flex flex-wrap gap-2 mt-3">
+                                <a href="#" class="btn btn-sm btn-outline-secondary">Growth</a>
+                                <a href="#" class="btn btn-sm btn-outline-secondary">Success</a>
+                                <a href="#" class="btn btn-sm btn-outline-secondary">Innovate</a>
+                                <a href="#" class="btn btn-sm btn-outline-secondary">Lead</a>
+                                <a href="#" class="btn btn-sm btn-outline-secondary">Tech</a>
+                                <a href="#" class="btn btn-sm btn-outline-secondary">Results</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
